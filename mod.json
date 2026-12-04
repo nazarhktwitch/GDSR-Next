@@ -1,0 +1,32 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "nazarhktwitch.gdsr-next",
+    "name": "GDSR-Next",
+    "developer": "NazarHK",
+    "version": "1.0.0",
+    "description": "GDSR-Next is a fork of GDSR Studio (Reviusion/GDSR-Studio), maintained with upstream support. Video recording inside GD!",
+    "tags": ["utility", "developer", "interface"],
+    "settings": {
+        "show-on-startup": {
+            "type": "bool",
+            "default": false,
+            "name": "Show on startup",
+            "description": "Open the GDSR Studio window automatically when the game launches."
+        },
+        "toggle-key-hint": {
+            "type": "title",
+            "name": "Hotkeys"
+        }
+    },
+    "resources": {
+        "files": [
+            "resources/ffmpeg.exe",
+            "resources/logo.png"
+        ]
+    },
+    "dependencies": {},
+    "incompatibilities": {}
+}
